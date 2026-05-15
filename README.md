@@ -1,13 +1,17 @@
-# 👁️ CyberSight AI: Real-Time Object Detection + Vision NLP
+# 👁️ YOLO-Vision-LLM: Real-Time Object Detection + Vision NLP
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](#)
 [![OpenCV](https://img.shields.io/badge/OpenCV-Dynamic%20HUD-green?logo=opencv&logoColor=white)](#)
 [![YOLO11](https://img.shields.io/badge/Ultralytics-YOLO11-yellow)](#)
 [![Mistral AI](https://img.shields.io/badge/Mistral-Pixtral_Large-orange)](#)
 
-**CyberSight AI** is an advanced hybrid AI agent that bridges the gap between **Edge Computer Vision** and **Cloud Vision-Language Models (NLP)**. 
+**YOLO-Vision-LLM** is an advanced hybrid AI agent that bridges the gap between **Edge Computer Vision** and **Cloud Vision-Language Models (NLP)**. 
 
 It uses **YOLO11** for lightning-fast real-time object detection and seamlessly integrates with **Mistral's Pixtral-Large** to give the system the ability to "understand" and converse about what it sees in real-time. 
+
+👨‍💻 **Developed by Aysush** 
+
+---
 
 ## 🚀 Key Features
 
@@ -19,7 +23,7 @@ It uses **YOLO11** for lightning-fast real-time object detection and seamlessly 
 
 ## 📸 Showcase
 
-*(Add a GIF or screenshot of your camera feed and terminal working here!)*
+
 > **Terminal:** `>>> Enter command or question: What color is the car on the screen?`
 > **Pixtral:** `The car on the screen is red.`
 
@@ -33,5 +37,5 @@ It uses **YOLO11** for lightning-fast real-time object detection and seamlessly 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/CyberSight-AI.git
-   cd CyberSight-AI
+   git clone https://github.com/twjarviszyra-web/YOLO-Vision-LLM.git
+   cd YOLO-Vision-LLM
